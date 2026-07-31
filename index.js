@@ -251,3 +251,7 @@ function debounce(fn, delay) {
 function throttle(fn, delay) {
     // Your code here
 }
+
+function kundan(fn, delay) {
+    // Your code her
+}
