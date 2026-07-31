@@ -255,3 +255,6 @@ function throttle(fn, delay) {
 function kundan(fn, delay) {
     // Your code her
 }
+function rahul(fn, delay) {
+    // Your code her
+}
